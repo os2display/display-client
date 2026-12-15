@@ -1,3 +1,11 @@
+> [!Important]
+> ### This project is no longer actively maintained.
+> The source code in this repository is no longer maintained. OS2Display 2.x is unmaintained. It has been superseded by [os2display/os2display](https://github.com/os2display/os2display) (OS2Display 3.x).
+>
+> Thank you to all who have contributed to this project. We recommend transitioning to [os2display/os2display](https://github.com/os2display/os2display) for continued support and updates. See the [upgrade guide](https://github.com/os2display/os2display/blob/main/UPGRADE.md).
+>
+<br>
+
 # Client
 
 This is the client that will display slides from OS2Display.

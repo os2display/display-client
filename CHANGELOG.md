@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- [#149](https://github.com/os2display/display-client/pull/149)
+  - Added archive notice to README.
+
 ## [2.3.2] - 2026-10-26
 
 - [#148](https://github.com/os2display/display-client/pull/148)
